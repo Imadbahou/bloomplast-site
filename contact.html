@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - BloomPlast 4.0</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <h1 class="logo">🌸 BloomPlast 4.0</h1>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Accueil</a>
+            <a href="produits.html" class="nav-link">Produits</a>
+            <a href="contact.html" class="nav-link active">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h2 class="hero-title">Contactez-Nous</h2>
+        <p class="hero-subtitle">Prêt à collaborer ? Envoyez-nous un message.</p>
+    </div>
+</section>
+
+<section class="container">
+    <div class="contact-grid">
+        <div class="contact-info">
+            <h3>📧 Coordonnées</h3>
+            <p><strong>Email :</strong> <a href="mailto:contact@bloomplast.ma">contact@bloomplast.ma</a></p>
+            <p><strong>Téléphone :</strong> +212 539 000 000</p>
+            <p><strong>Adresse :</strong> Zone Industrielle Sidi Bouknadel, Salé, Maroc</p>
+            <p><strong>Horaires :</strong> Lundi–Vendredi : 8h30–17h30</p>
+            <p><strong>Localisation :</strong> <a href="https://maps.app.goo.gl/example" target="_blank">Voir sur Google Maps</a></p>
+        </div>
+        <div class="contact-form">
+            <h3>📩 Formulaire de contact</h3>
+            <form id="contact-form">
+                <input type="text" placeholder="Nom & Prénom" required>
+                <input type="email" placeholder="Email" required>
+                <input type="tel" placeholder="Téléphone">
+                <textarea placeholder="Votre message..." rows="5" required></textarea>
+                <button type="submit" class="submit-btn">Envoyer</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 BloomPlast 4.0 - Tous droits réservés</p>
+    </div>
+</footer>
+
+<script>
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert("Formulaire reçu ! Nous vous contacterons rapidement.");
+});
+</script>
+</body>
+</html>
