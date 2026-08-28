@@ -5,6 +5,7 @@
     --dark: #1B5E20;
     --gray: #757575;
     --white: #FFFFFF;
+    --accent: #FFD600;
 }
 
 * {
@@ -108,6 +109,73 @@ body {
     margin-bottom: 0.5rem;
 }
 
+/* KPIs */
+.kpis {
+    padding: 2rem 0;
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--white);
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.kpi-card {
+    background-color: var(--accent);
+    color: var(--dark);
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.kpi-value {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.kpi-label {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Financial Table */
+.financial-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.financial-table th, .financial-table td {
+    padding: 0.8rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.financial-table th {
+    background-color: var(--primary);
+    color: var(--white);
+    font-weight: 600;
+}
+
+.financial-table tr:hover {
+    background-color: var(--light);
+}
+
 /* Products */
 .product {
     background-color: var(--light);
@@ -160,6 +228,7 @@ body {
     font-weight: bold;
     display: inline-block;
     transition: background-color 0.3s ease;
+    border: 2px solid var(--primary);
 }
 
 .cta-button:hover {
